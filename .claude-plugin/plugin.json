@@ -1,18 +1,18 @@
 {
   "name": "laris",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Search your LARIS records and work out prices with your own price rules. Read-only.",
   "author": {
     "name": "SPARK SURGE"
   },
-  "homepage": "https://laris.larmkx.com/#/developers",
-  "privacyPolicyUrl": "https://laris.larmkx.com/privacy",
+  "homepage": "https://larisniaga.com/#/developers",
+  "privacyPolicyUrl": "https://larisniaga.com/privacy",
   "userConfig": {
     "server": {
       "type": "string",
       "title": "LARIS address",
       "description": "Leave as it is for LARIS cloud. For your own Enterprise server type its https address, without a slash at the end.",
-      "default": "https://laris.larmkx.com",
+      "default": "https://larisniaga.com",
       "required": false
     }
   }

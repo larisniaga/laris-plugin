@@ -9,7 +9,7 @@ You need no key. The tool opens LARIS in your browser, you sign in as the owner,
 **Claude Code**: run this once, then type `/mcp`, choose laris and Authenticate.
 
 ```
-claude mcp add --transport http --scope user laris https://laris.larmkx.com/api/mcp
+claude mcp add --transport http --scope user laris https://larisniaga.com/api/mcp
 ```
 
 Or install this plugin, which also brings the instructions in `skills/`:
@@ -21,12 +21,12 @@ Or install this plugin, which also brings the instructions in `skills/`:
 
 Then type `/mcp`, choose laris and Authenticate, the same as above. You sign in once; Claude Code keeps the sign-in.
 
-**Claude** (web, desktop, phone): in the settings for connectors, add a custom connector with the address `https://laris.larmkx.com/api/mcp`.
+**Claude** (web, desktop, phone): in the settings for connectors, add a custom connector with the address `https://larisniaga.com/api/mcp`.
 
 **Antigravity**: add this to `~/.gemini/config/mcp_config.json`, then open MCP Servers, choose laris and Authenticate.
 
 ```json
-{ "mcpServers": { "laris": { "serverUrl": "https://laris.larmkx.com/api/mcp" } } }
+{ "mcpServers": { "laris": { "serverUrl": "https://larisniaga.com/api/mcp" } } }
 ```
 
 To add the instructions in `skills/` as well:
@@ -36,7 +36,7 @@ git clone https://github.com/larisniaga/laris-plugin
 agy plugin install laris-plugin
 ```
 
-**Your own Enterprise server**: use its address instead of `laris.larmkx.com`.
+**Your own Enterprise server**: use its address instead of `larisniaga.com`.
 
 **Several businesses**: press "Allow, then add another business" and sign in to the next one. The tool then asks which business you mean.
 
@@ -60,6 +60,6 @@ To change, pause or stop a tool: LARIS, Connect to external platforms, AI tools.
 
 ## Help
 
-[Guide for developers](https://laris.larmkx.com/#/developers) · [Support](https://laris.larmkx.com/#/support) · [Report a problem](https://laris.larmkx.com/#/report)
+[Guide for developers](https://larisniaga.com/#/developers) · [Support](https://larisniaga.com/#/support) · [Report a problem](https://larisniaga.com/#/report)
 
 LARIS is made by SPARK SURGE. This plugin is open source under the [Apache License 2.0](LICENSE).
