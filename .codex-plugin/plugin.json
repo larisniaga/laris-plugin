@@ -1,0 +1,22 @@
+{
+  "name": "laris",
+  "version": "0.4.0",
+  "description": "Search your LARIS records and work out prices with your own price rules.",
+  "author": { "name": "Solventure Technologies", "url": "https://larisniaga.com" },
+  "homepage": "https://larisniaga.com/#/developers",
+  "repository": "https://github.com/larisniaga/laris-plugin",
+  "license": "Apache-2.0",
+  "skills": "./skills/",
+  "mcpServers": "./.codex-plugin/mcp.json",
+  "interface": {
+    "displayName": "LARIS",
+    "shortDescription": "Look up your quotes and orders, and work out prices",
+    "developerName": "Solventure Technologies",
+    "category": "Productivity",
+    "capabilities": ["Read"],
+    "websiteURL": "https://larisniaga.com",
+    "privacyPolicyURL": "https://larisniaga.com/privacy",
+    "termsOfServiceURL": "https://larisniaga.com/terms",
+    "defaultPrompt": ["Which LARIS orders are late or not paid?", "Work out a price with my LARIS price rules."]
+  }
+}

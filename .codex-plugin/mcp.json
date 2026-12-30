@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "laris": { "type": "http", "url": "https://larisniaga.com/api/mcp" }
+  }
+}

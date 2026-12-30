@@ -5,7 +5,7 @@ description: Use when the user asks about their LARIS business records (quotes, 
 
 # LARIS
 
-LARIS is the user's quoting and order system. The `laris` MCP server reads the businesses the owner allowed, and only what they ticked. It cannot change anything.
+LARIS is the user's quoting and order system. The `laris` MCP server reads the businesses the owner allowed, and only what they ticked. It cannot send, approve or change a record. The one thing it can save is a suggested document template, which waits for the owner.
 
 | Tool | Use it for |
 |---|---|
@@ -14,6 +14,7 @@ LARIS is the user's quoting and order system. The `laris` MCP server reads the b
 | `list_products` | The products that can be priced by rule, each with its `recipe_key` |
 | `price_items` | Selling prices for `recipe_key` and `qty`, from the business's own rules |
 | `list_orders` | What is due, late or unpaid: `status` (`todo`, `doing`, `done`), `late`, `limit`. Only there when the owner ticked it; if it is missing, say so |
+| `get_document_template`, `save_document_template` | A new look for an invoice, receipt or other paper. Only when the user asks for it, and only there when the owner ticked it. Read the template first; papers change only after the owner presses Use it in LARIS |
 
 ## The owner's own commands
 
@@ -42,7 +43,7 @@ A price is not a quote: nothing was saved or sent. To make the quote, the user o
 
 | Code | Meaning | What to tell the user |
 |---|---|---|
-| `bad_key` | Not signed in, or stopped by the owner | Sign in again: in Claude Code `/mcp`, laris, Authenticate |
+| `bad_key` | Not signed in, or stopped by the owner | Sign in again: in Claude Code `/mcp`, laris, Authenticate; in Codex `codex mcp login laris`; in OpenClaw `openclaw mcp login laris` |
 | `paused`, `expired` | The owner paused it, or its end date passed | The owner changes it in LARIS: Connect to external platforms, AI tools |
 | `owner_gone` | The person who allowed it is no longer an owner there | A current owner connects the tool again |
 | `ai_consent_required` | Reading records by AI is off | The owner chooses "Guide plus my data, read by the AI" in AI settings |

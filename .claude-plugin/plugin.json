@@ -1,9 +1,9 @@
 {
   "name": "laris",
-  "version": "0.3.1",
-  "description": "Search your LARIS records and work out prices with your own price rules. Read-only.",
+  "version": "0.4.0",
+  "description": "Search your LARIS records and work out prices with your own price rules.",
   "author": {
-    "name": "SPARK SURGE"
+    "name": "Solventure Technologies"
   },
   "homepage": "https://larisniaga.com/#/developers",
   "privacyPolicyUrl": "https://larisniaga.com/privacy",
