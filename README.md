@@ -1,5 +1,7 @@
 # LARIS for AI tools
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/larisniaga-laris-plugin-dw742c?v=021ac437affd2efab4d530f42e1d799e)](https://m8ven.ai/mcp/larisniaga-laris-plugin-dw742c?s=readme)
+
 Lets an AI tool search your LARIS records and work out prices with your own price rules. Read-only: it cannot save, send or approve anything.
 
 You need no key. The tool opens LARIS in your browser, you sign in as the owner, choose what it may use and press **Allow**.
